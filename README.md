@@ -14,6 +14,20 @@ Digital sovereignty matters to me: I want to know where my data lives and who co
 
 ### ▸ OPEN SOURCE
 
+#### <a href="https://github.com/kliqtape/kliqtape"><img src="assets/icons/kliqtape.png" width="28" align="absmiddle" alt=""></a> [Kliqtape](https://github.com/kliqtape/kliqtape)
+
+A social app for small, fixed groups of friends, without ads, algorithm or likes. Every group is a cassette: side A is the group's lasting archive, side B its ongoing group chat. Instead of likes you react with a few seconds of voice, and instead of an endless feed the tape simply ends. Communities can run their own server and still use the official app.
+
+<sub>React 19 · TypeScript · Express · SQLite · installable PWA prototype, native app planned · 146 API tests with CI · AGPL-3.0</sub><br>
+**[Repository →](https://github.com/kliqtape/kliqtape)** · [Concept](https://github.com/kliqtape/kliqtape/blob/main/docs/CONCEPT.md) · [kliqtape.de](https://kliqtape.de)
+
+#### [Luna Sovereign Mesh](https://github.com/Guppy997/luna-sovereign-mesh)
+
+My self-hosted infrastructure: a single-node Kubernetes cluster run strictly through GitOps. Argo CD syncs everything from Git, secrets are encrypted with SOPS and age before they touch the repo, and nothing is exposed to the internet. Nine postmortems document what actually broke and how it was fixed.
+
+<sub>k3s · Argo CD · SOPS + age · Tailscale · Renovate · schema checks in CI · Apache-2.0</sub><br>
+**[Repository →](https://github.com/Guppy997/luna-sovereign-mesh)** · [Postmortems](https://github.com/Guppy997/luna-sovereign-mesh#incident-postmortems) · [Security](https://github.com/Guppy997/luna-sovereign-mesh/blob/main/docs/security.md)
+
 #### <a href="https://github.com/Guppy997/lern-pwa"><img src="assets/icons/lern-pwa.png" width="28" align="absmiddle" alt=""></a> [Lern-PWA](https://github.com/Guppy997/lern-pwa)
 
 A study tracker for focused learning. Plan your day per project, learn in focus sessions (25/5, 52/17 or your own length) and write down what stuck right after each one. A learning calendar and weekly stats show when, how long and how well you studied.
@@ -28,18 +42,9 @@ A workout tracker for home and gym. A short daily routine to tick off, plus gym 
 <sub>React · Express · SQLite · Docker · installable PWA · 18 API tests with CI · MIT</sub><br>
 **[Repository →](https://github.com/Guppy997/fitness-pwa)** · [Features](https://github.com/Guppy997/fitness-pwa#funktionen) · [Self-hosting](https://github.com/Guppy997/fitness-pwa#selbst-hosten)
 
-<sub>Both are self-hosted on my Raspberry Pi 5: no account, no tracking. The interface and READMEs are in German, each README starts with a short English summary.</sub>
+<sub>Lern-PWA and Fitness-PWA are self-hosted on my Raspberry Pi 5: no account, no tracking. The interfaces and most READMEs are in German, each README starts with a short English summary.</sub>
 
 ### ▸ PROJECTS
-
-#### <a href="https://kliqtape.de"><img src="assets/icons/kliqtape.png" width="28" align="absmiddle" alt=""></a> [Kliqtape](https://kliqtape.de)
-
-A social app for small, fixed groups of friends, without ads, algorithm or likes. Every group is a cassette: side A is the group's lasting archive, side B its ongoing group chat. Instead of likes you react with a few seconds of voice, and instead of an endless feed the tape simply ends. At its heart is the mixtape: a playlist you put together for exactly one person, with a cover and a handwritten dedication.
-
-<sub>React 19 · TypeScript · Express · SQLite · installable PWA prototype, native app planned · 146 API tests with CI · AGPL-3.0</sub><br>
-**[kliqtape.de →](https://kliqtape.de)**
-
-<sub>Open source under AGPL-3.0. The repository goes public soon.</sub>
 
 #### <a href="https://github.com/Guppy997/weddingkids-showcase"><img src="assets/icons/weddingkids.png" width="28" align="absmiddle" alt=""></a> [WeddingKids](https://github.com/Guppy997/weddingkids-showcase)
 
@@ -49,6 +54,14 @@ Planning app for a small company that looks after children at weddings, in produ
 **[Repository →](https://github.com/Guppy997/weddingkids-showcase)** · [Security](https://github.com/Guppy997/weddingkids-showcase#sicherheit-und-datenschutz) · [Architecture](https://github.com/Guppy997/weddingkids-showcase#architektur)
 
 <sub>The repository is a showcase with demo data, the production code stays private.</sub>
+
+### ▸ BUILT WITH MY BROTHER [@LODLXD](https://github.com/LODLXD)
+
+Hardware projects we build together for ourselves: Noah handles mechanics, wiring and testing on the real device, I write the firmware and software.
+
+- **[Leitstand](https://github.com/LODLXD/Leitstand)**: a desk control panel for the Mac with an ESP32-S3, a 4.3" display, a rotary knob and mechanical keys, plus a menu bar app that tracks time per project. <sub>ESP32-S3 · PlatformIO · Tauri · Rust · React · MIT</sub>
+- **[Rigobert](https://github.com/LODLXD/rigobert-showcase)**: ESP32 firmware for an automatic chicken coop door with a local web UI, tested with host unit tests and in QEMU. <sub>C · ESP-IDF · QEMU · MIT</sub>
+- **[Riftsort](https://github.com/LODLXD/riftsort-showcase)**: a sorting machine for trading cards with a Raspberry Pi camera and an ESP32-S3, in an early stage. <sub>Python · FastAPI · React · ESP32-S3 · MIT</sub>
 
 ### ▸ TOOLKIT
 
